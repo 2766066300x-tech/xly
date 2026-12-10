@@ -1,0 +1,22 @@
+{
+  "banners": [
+    {
+      "id": "1",
+      "imageUrl": "https://raw.githubusercontent.com/2766066300x-tech/-/main/%E7%AE%80%E5%8A%A9%E6%89%8B_1796637648517.jpg",
+      "link": "",
+      "text": "小林音乐 · 用心倾听每一首"
+    },
+    {
+      "id": "2",
+      "imageUrl": "https://raw.githubusercontent.com/2766066300x-tech/-/main/%E7%AE%80%E5%8A%A9%E6%89%8B_1796637652283.jpg",
+      "link": "",
+      "text": "小林音乐 · 你的私人音乐库"
+    },
+    {
+      "id": "3",
+      "imageUrl": "https://raw.githubusercontent.com/2766066300x-tech/-/main/%E7%AE%80%E5%8A%A9%E6%89%8B_1796637654715.jpg",
+      "link": "",
+      "text": "小林音乐 · 自定义音源 无限畅听"
+    }
+  ]
+}
